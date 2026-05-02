@@ -1,0 +1,16 @@
+module top;
+    logic clk;
+
+    initial clk = 0;
+    always #50 clk = ~clk;
+
+    mem_if mif(.clk(clk));
+
+    my_mem DUT (.mif(mif.DUT));
+    test t1 (.mif(mif.TB));
+
+      initial begin
+    $fsdbDumpfile("waves.fsdb");
+    $fsdbDumpvars(0, top);
+  end
+endmodule

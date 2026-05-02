@@ -1,0 +1,84 @@
+Command: /home/st11/HW4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  2 22:16 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+=========================================================
+ HW#4 - Memory Testbench Starting
+=========================================================
+[50] GEN:      addr=0x3328 data_in=0xa9
+[150] GEN:      addr=0x6ddf data_in=0xb8
+[250] GEN:      addr=0xfcb8 data_in=0xee
+[350] GEN:      addr=0xe011 data_in=0xaa
+[450] GEN:      addr=0xb45c data_in=0xab
+[450] data_out = 9'b010101001 (0x0a9)
+[450] MATCH:    addr=0x3328 expected=0xa9 got=0xa9
+[550] GEN:      addr=0x4222 data_in=0xb4
+[650] GEN:      addr=0x0d47 data_in=0xf9
+[650] data_out = 9'b010111000 (0x0b8)
+[650] MATCH:    addr=0x6ddf expected=0xb8 got=0xb8
+[750] GEN:      addr=0x7119 data_in=0x1f
+[850] GEN:      addr=0xc3c2 data_in=0xf6
+[850] data_out = 9'b011101110 (0x0ee)
+[850] MATCH:    addr=0xfcb8 expected=0xee got=0xee
+[950] GEN:      addr=0xccd1 data_in=0x1f
+[1050] GEN:      addr=0xe2d2 data_in=0xf5
+[1050] data_out = 9'b010101010 (0x0aa)
+[1050] MATCH:    addr=0xe011 expected=0xaa got=0xaa
+[1150] GEN:      addr=0x402e data_in=0x55
+[1250] GEN:      addr=0xc2c5 data_in=0x2b
+[1250] data_out = 9'b110101011 (0x1ab)
+[1250] MATCH:    addr=0xb45c expected=0x1ab got=0x1ab
+[1350] GEN:      addr=0xc8ee data_in=0x13
+[1450] GEN:      addr=0xc439 data_in=0x7d
+[1450] data_out = 9'b010110100 (0x0b4)
+[1450] MATCH:    addr=0x4222 expected=0xb4 got=0xb4
+[1550] GEN:      addr=0x6224 data_in=0x5f
+[1650] GEN:      addr=0x5ca2 data_in=0x96
+[1650] data_out = 9'b011111001 (0x0f9)
+[1650] MATCH:    addr=0xd47 expected=0xf9 got=0xf9
+[1750] GEN:      addr=0x6150 data_in=0x99
+[1850] GEN:      addr=0x4700 data_in=0x19
+[1850] data_out = 9'b100011111 (0x11f)
+[1850] MATCH:    addr=0x7119 expected=0x11f got=0x11f
+[1950] GEN:      addr=0x5c88 data_in=0xcb
+[2050] data_out = 9'b011110110 (0x0f6)
+[2050] MATCH:    addr=0xc3c2 expected=0xf6 got=0xf6
+[2250] data_out = 9'b100011111 (0x11f)
+[2250] MATCH:    addr=0xccd1 expected=0x11f got=0x11f
+[2450] data_out = 9'b011110101 (0x0f5)
+[2450] MATCH:    addr=0xe2d2 expected=0xf5 got=0xf5
+[2650] data_out = 9'b001010101 (0x055)
+[2650] MATCH:    addr=0x402e expected=0x55 got=0x55
+[2850] data_out = 9'b000101011 (0x02b)
+[2850] MATCH:    addr=0xc2c5 expected=0x2b got=0x2b
+[3050] data_out = 9'b100010011 (0x113)
+[3050] MATCH:    addr=0xc8ee expected=0x113 got=0x113
+[3250] data_out = 9'b001111101 (0x07d)
+[3250] MATCH:    addr=0xc439 expected=0x7d got=0x7d
+[3450] data_out = 9'b001011111 (0x05f)
+[3450] MATCH:    addr=0x6224 expected=0x5f got=0x5f
+[3650] data_out = 9'b010010110 (0x096)
+[3650] MATCH:    addr=0x5ca2 expected=0x96 got=0x96
+[3850] data_out = 9'b010011001 (0x099)
+[3850] MATCH:    addr=0x6150 expected=0x99 got=0x99
+[4050] data_out = 9'b100011001 (0x119)
+[4050] MATCH:    addr=0x4700 expected=0x119 got=0x119
+[4250] data_out = 9'b111001011 (0x1cb)
+[4250] MATCH:    addr=0x5c88 expected=0x1cb got=0x1cb
+[4250] Total errors = 0
+=========================================================
+ TEST PASSED
+=========================================================
+$finish called from file "./verif/test.sv", line 113.
+$finish at simulation time                 4250
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 4250
+CPU Time:      0.350 seconds;       Data structure size:   0.0Mb
+Sat May  2 22:16:51 2026
